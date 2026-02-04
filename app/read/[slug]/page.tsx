@@ -28,5 +28,5 @@ export default function ReadPage({ params }: { params: { slug: string } }) {
   const content = fs.readFileSync(filePath, "utf-8");
   const title = formatTitle(params.slug);
 
-  return <ReadingView title={title} content={content} />;
+  return <ReadingView title={title} content={content} slug={params.slug} />;
 }
